@@ -38,7 +38,7 @@ jobs:
             exit 0
           fi
 
-          branch="posts-refresh"
+          branch="posts-refresh-daily"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
